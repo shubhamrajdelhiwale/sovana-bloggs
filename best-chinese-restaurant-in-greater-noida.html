@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -282,6 +281,23 @@ a {
   font-size: clamp(25px, 3vw, 32px);
   line-height: 1.3;
   font-weight: 400;
+}
+
+/* FEATURED ARTICLE IMAGE */
+
+.article-featured-image {
+  width: 100%;
+  margin: 0 0 32px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.article-featured-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
 }
 
 /* KEYWORD LINKS */
@@ -645,6 +661,13 @@ a {
   <article class="article-wrap">
     <div class="article-content">
 
+      <!-- FEATURED IMAGE ADDED -->
+      <div class="article-featured-image">
+        <img
+          src="./images/best-chinese-restaurants-in-greater-noida.webp"
+          alt="Best Chinese Restaurant in Greater Noida - SOVANA By Trees and Treats">
+      </div>
+
       <p>Chinese food is one of the most popular choices for family meals, and for many people it is the first option that comes to mind when they want a change from their usual routine. Greater Noida has a growing dining scene, so there are more places to choose from than before. Still, finding a Chinese restaurant that suits the whole group takes more than checking the menu. Some people want bold, familiar flavours, others prefer lighter dishes, and most families also want a comfortable place to sit and talk. The <a class="keyword-link" href="https://sovana.in/">Best Chinese Restaurant in Greater Noida</a> is one that gets all of these right.</p>
 
       <p>Choosing a restaurant for a family outing involves more than the food itself. A quick lunch after shopping, a relaxed weekend dinner or a birthday celebration may each call for a different kind of setting. Families often look for a place where the experience feels easy rather than rushed, where the seating is comfortable and where different food preferences can be accommodated. When searching for a Chinese restaurant in Greater Noida, it helps to look at the complete experience, including the atmosphere, the variety on the menu and the convenience of the location.</p>
@@ -818,7 +841,7 @@ a {
     <p class="sovana-footer__credit">
       Designed and Developed by
       <a href="https://snapticlemedia.in/"
-         
+
          "><strong>SNAPTICLEMEDIA</strong></a>
     </p>
 
