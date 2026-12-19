@@ -1,688 +1,1597 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Top Restaurant in Greater Noida | SOVANA By Trees and Treats</title>
-
-  <meta name="description" content="Discover SOVANA By Trees and Treats, a top restaurant in Greater Noida offering pure vegetarian multi-cuisine dining, garden-themed ambience and indoor and outdoor seating.">
-
-  <meta name="keywords" content="Top Restaurant in Greater Noida, Pure Vegetarian Restaurant in Greater Noida, Family Restaurant in Greater Noida, SOVANA By Trees and Treats, Restaurant in Knowledge Park 3">
-
-  <link rel="canonical" href="https://blog.sovana.in/top-restaurant-in-greater-noida.html/">
-  <link rel="icon" type="image/png" href="https://sovana.in/favicon.png">
-
-  <meta property="og:title" content="Top Restaurant in Greater Noida: SOVANA By Trees and Treats">
-  <meta property="og:description" content="Explore SOVANA By Trees and Treats, a pure vegetarian multi-cuisine restaurant in Knowledge Park III, Greater Noida.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://blog.sovana.in/top-restaurant-in-greater-noida/">
-  <meta property="og:site_name" content="SOVANA By Trees and Treats">
-
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Top Restaurant in Greater Noida: SOVANA By Trees and Treats">
-  <meta name="twitter:description" content="Discover vegetarian dining, garden-themed ambience and multi-cuisine options at SOVANA, Knowledge Park III, Greater Noida.">
-
-  <style>
-    :root {
-      --navy: #102d50;
-      --blue: #173f69;
-      --gold: #c49a55;
-      --cream: #f8f5ef;
-      --text: #30343a;
-      --muted: #6e747b;
-      --white: #ffffff;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      color: var(--text);
-      background: #fff;
-      line-height: 1.8;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    /* HEADER */
-
-    .site-header {
-      width: 100%;
-      padding: 15px 5%;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      background: rgba(255, 255, 255, 0.97);
-      box-shadow: 0 3px 18px rgba(0, 0, 0, 0.07);
-    }
-
-    .navbar {
-      max-width: 1350px;
-      margin: auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 25px;
-    }
-
-    .logo img {
-      display: block;
-      width: 175px;
-      height: auto;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 27px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--navy);
-      transition: color 0.3s ease;
-    }
-
-    .nav-links a:hover {
-      color: var(--gold);
-    }
-
-    .nav-cta {
-      background: var(--navy);
-      color: #fff !important;
-      padding: 11px 20px;
-      border-radius: 30px;
-    }
-
-    .nav-cta:hover {
-      background: var(--gold);
-      color: #fff !important;
-    }
-
-    .menu-toggle {
-      display: none;
-      border: 0;
-      background: none;
-      color: var(--navy);
-      font-size: 27px;
-      cursor: pointer;
-    }
-
-    /* HERO */
-
-    .article-hero {
-      background: var(--cream);
-      padding: 75px 20px 65px;
-      text-align: center;
-      border-bottom: 1px solid #eee8dd;
-    }
-
-    .hero-inner {
-      max-width: 950px;
-      margin: auto;
-    }
-
-    .article-category {
-      display: inline-block;
-      color: var(--gold);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      margin-bottom: 20px;
-    }
-
-    .article-hero h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      color: var(--navy);
-      font-size: clamp(32px, 5vw, 51px);
-      line-height: 1.22;
-      font-weight: 500;
-      margin-bottom: 20px;
-    }
-
-    .article-byline {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .article-byline strong {
-      color: var(--navy);
-    }
-
-    .gold-line {
-      width: 65px;
-      height: 3px;
-      background: var(--gold);
-      margin: 25px auto 0;
-    }
-
-    /* ARTICLE */
-
-    .article-wrapper {
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 65px 25px 85px;
-    }
-
-    .article-content {
-      font-size: 16px;
-      line-height: 1.95;
-      color: #42474d;
-    }
-
-    .article-content p {
-      margin-bottom: 25px;
-    }
-
-    .article-content h2 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 29px;
-      line-height: 1.35;
-      color: var(--navy);
-      font-weight: 500;
-      margin-top: 48px;
-      margin-bottom: 20px;
-    }
-
-    .article-content strong {
-      color: var(--navy);
-    }
-
-    .article-content a.keyword-link {
-      color: var(--blue);
-      font-weight: 700;
-      text-decoration: underline;
-      text-decoration-color: var(--gold);
-      text-decoration-thickness: 1px;
-      text-underline-offset: 4px;
-    }
-
-    .article-content a.keyword-link:hover {
-      color: var(--gold);
-    }
-
-    .article-content a.content-link {
-      color: var(--blue);
-      font-weight: 600;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    .article-content a.content-link:hover {
-      color: var(--gold);
-    }
-
-    /* ARTICLE CTA */
-
-    .article-cta {
-      margin-top: 55px;
-      padding: 38px 35px;
-      background: var(--cream);
-      border-left: 4px solid var(--gold);
-      text-align: center;
-    }
-
-    .article-cta h3 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 27px;
-      font-weight: 500;
-      color: var(--navy);
-      margin-bottom: 12px;
-    }
-
-    .article-cta p {
-      color: var(--muted);
-      margin-bottom: 22px;
-    }
-
-    .cta-button {
-      display: inline-block;
-      background: var(--navy);
-      color: #fff;
-      padding: 12px 28px;
-      border-radius: 30px;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      transition: background 0.3s ease;
-    }
-
-    .cta-button:hover {
-      background: var(--gold);
-    }
-
-    /* FOOTER */
-
-    .site-footer {
-      background: var(--navy);
-      color: #fff;
-      padding: 65px 5% 25px;
-    }
-
-    .footer-container {
-      max-width: 1350px;
-      margin: auto;
-      display: grid;
-      grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
-      gap: 45px;
-    }
-
-    .footer-brand img {
-      width: 180px;
-      height: auto;
-      margin-bottom: 18px;
-      filter: brightness(0) invert(1);
-    }
-
-    .footer-tagline {
-      color: var(--gold);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      margin-bottom: 16px;
-    }
-
-    .footer-brand p,
-    .footer-column p {
-      color: #d2dbe4;
-      font-size: 13px;
-      line-height: 1.9;
-    }
-
-    .footer-column h3 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 20px;
-      font-weight: 500;
-      margin-bottom: 20px;
-      color: #fff;
-    }
-
-    .footer-column ul {
-      list-style: none;
-    }
-
-    .footer-column li {
-      margin-bottom: 10px;
-    }
-
-    .footer-column a {
-      color: #d2dbe4;
-      font-size: 13px;
-      transition: color 0.3s ease;
-    }
-
-    .footer-column a:hover {
-      color: var(--gold);
-    }
-
-    .footer-column p {
-      margin-bottom: 12px;
-    }
-
-    .footer-bottom {
-      max-width: 1350px;
-      margin: 45px auto 0;
-      padding-top: 22px;
-      border-top: 1px solid rgba(255, 255, 255, 0.17);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .footer-bottom p {
-      color: #bdc9d5;
-      font-size: 12px;
-    }
-
-    .footer-bottom a {
-      color: var(--gold);
-      font-weight: 700;
-    }
-
-    /* RESPONSIVE */
-
-    @media (max-width: 1050px) {
-      .nav-links {
-        gap: 15px;
-      }
-
-      .nav-links a {
-        font-size: 12px;
-      }
-
-      .logo img {
-        width: 150px;
-      }
-    }
-
-    @media (max-width: 850px) {
-      .menu-toggle {
-        display: block;
-      }
-
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        padding: 20px 6% 25px;
-        background: #fff;
-        box-shadow: 0 10px 18px rgba(0, 0, 0, 0.08);
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 17px;
-      }
-
-      .nav-links.active {
-        display: flex;
-      }
-
-      .nav-links a {
-        font-size: 14px;
-      }
-
-      .nav-cta {
-        display: inline-block;
-      }
-
-      .footer-container {
-        grid-template-columns: 1fr 1fr;
-        gap: 35px;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .site-header {
-        padding: 13px 5%;
-      }
-
-      .logo img {
-        width: 145px;
-      }
-
-      .article-hero {
-        padding: 55px 18px 48px;
-      }
-
-      .article-hero h1 {
-        font-size: 34px;
-      }
-
-      .article-wrapper {
-        padding: 45px 20px 60px;
-      }
-
-      .article-content {
-        font-size: 15px;
-        line-height: 1.9;
-      }
-
-      .article-content h2 {
-        font-size: 25px;
-        margin-top: 38px;
-      }
-
-      .article-cta {
-        padding: 30px 20px;
-      }
-
-      .footer-container {
-        grid-template-columns: 1fr;
-        gap: 30px;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-    }
-  </style>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Top Restaurant in Greater Noida | SOVANA By Trees and Treats</title>
+
+<meta name="description" content="Discover SOVANA By Trees and Treats, a top restaurant in Greater Noida offering pure vegetarian multi-cuisine dining, garden-themed ambience and indoor and outdoor seating.">
+
+<meta name="keywords" content="Top Restaurant in Greater Noida, Pure Vegetarian Restaurant in Greater Noida, Family Restaurant in Greater Noida, SOVANA By Trees and Treats, Restaurant in Knowledge Park 3">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="SOVANA By Trees and Treats">
+
+<link rel="canonical" href="https://blog.sovana.in/top-restaurant-in-greater-noida.html">
+
+<link rel="icon" type="image/png" href="https://sovana.in/favicon.png">
+
+<!-- OPEN GRAPH -->
+
+<meta property="og:title" content="Top Restaurant in Greater Noida: SOVANA By Trees and Treats">
+
+<meta property="og:description" content="Explore SOVANA By Trees and Treats, a pure vegetarian multi-cuisine restaurant in Knowledge Park III, Greater Noida.">
+
+<meta property="og:type" content="article">
+
+<meta property="og:url" content="https://blog.sovana.in/top-restaurant-in-greater-noida.html">
+
+<meta property="og:image" content="https://blog.sovana.in/images/top-restaurant-in-greater-noida.webp">
+
+<meta property="og:site_name" content="SOVANA By Trees and Treats">
+
+<!-- TWITTER -->
+
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title" content="Top Restaurant in Greater Noida: SOVANA By Trees and Treats">
+
+<meta name="twitter:description" content="Discover vegetarian dining, garden-themed ambience and multi-cuisine options at SOVANA, Knowledge Park III, Greater Noida.">
+
+<meta name="twitter:image" content="https://blog.sovana.in/images/top-restaurant-in-greater-noida.webp">
+
+<!-- GOOGLE FONTS -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
+<!-- BLOG SCHEMA -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Top Restaurant in Greater Noida: SOVANA By Trees and Treats",
+  "description": "Discover SOVANA By Trees and Treats, a top restaurant in Greater Noida offering pure vegetarian multi-cuisine dining, garden-themed ambience and indoor and outdoor seating.",
+  "image": "https://blog.sovana.in/images/top-restaurant-in-greater-noida.webp",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://blog.sovana.in/top-restaurant-in-greater-noida.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "SOVANA By Trees and Treats",
+    "url": "https://sovana.in/"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "SOVANA By Trees and Treats"
+  }
+}
+</script>
+
+<style>
+
+:root {
+  --blue: #0752a0;
+  --dark-blue: #08499a;
+  --navy: #153c5c;
+  --gold: #c9ad69;
+  --muted: #788696;
+  --light: #f3f8fd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--navy);
+  background: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* HEADER - SAME SOVANA DESIGN */
+
+.header {
+  position: sticky;
+  top: 12px;
+  z-index: 999;
+  width: 96%;
+  min-height: 76px;
+  margin: 15px auto 0;
+  padding: 8px 22px 8px 28px;
+  border: 1px solid #8db2d4;
+  border-radius: 50px;
+  background: rgba(255,255,255,.97);
+  box-shadow: 0 14px 35px rgba(22,57,91,.10);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  width: 290px;
+  height: 60px;
+  background: transparent;
+  padding: 0;
+  border: none;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.navigation a {
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 13px;
+  border-radius: 30px;
+  transition: .3s;
+}
+
+.navigation a:hover {
+  background: var(--blue);
+  color: white;
+}
+
+.navigation .blog-active {
+  background: var(--blue);
+  color: white;
+}
+
+.login {
+  border: 1px solid #e0e6ec;
+  border-radius: 40px;
+  padding: 13px 22px;
+  color: var(--blue);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 25px;
+  cursor: pointer;
+  color: var(--blue);
+}
+
+/* ARTICLE HERO */
+
+.article-hero {
+  padding: 85px 7% 75px;
+  background: linear-gradient(180deg, #f1f7fd, #ffffff);
+  text-align: center;
+}
+
+.breadcrumb {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+.breadcrumb a {
+  color: var(--blue);
+}
+
+.article-category {
+  display: inline-block;
+  color: #ad9254;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.article-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.12;
+  font-weight: 500;
+  color: var(--navy);
+  max-width: 1100px;
+  margin: auto;
+}
+
+.article-hero h1 em {
+  color: var(--blue);
+}
+
+.article-hero > p {
+  max-width: 750px;
+  margin: 24px auto;
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+.article-meta {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  color: #788696;
+  font-size: 12px;
+  margin-top: 28px;
+}
+
+.article-meta span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+/* MAIN LAYOUT */
+
+.article-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 65px 30px 100px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 65px;
+  align-items: start;
+}
+
+.article-content {
+  min-width: 0;
+}
+
+.cover-image {
+  width: 100%;
+  height: 450px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #e8f0f8;
+  margin-bottom: 35px;
+}
+
+.cover-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.article-intro {
+  font-size: 17px;
+  line-height: 2;
+  color: #627486;
+  margin-bottom: 35px;
+}
+
+.article-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 37px;
+  line-height: 1.25;
+  font-weight: 500;
+  color: var(--navy);
+  margin: 48px 0 20px;
+}
+
+.article-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 500;
+  color: var(--blue);
+  margin: 30px 0 14px;
+}
+
+.article-content p {
+  font-size: 15px;
+  line-height: 2;
+  color: #65788a;
+  margin-bottom: 19px;
+}
+
+.article-content ul,
+.article-content ol {
+  padding-left: 25px;
+  margin: 15px 0 25px;
+}
+
+.article-content li {
+  font-size: 15px;
+  line-height: 2;
+  color: #65788a;
+  padding-left: 5px;
+  margin-bottom: 7px;
+}
+
+.article-content a {
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #c9ad69;
+  text-underline-offset: 4px;
+}
+
+.article-content a:hover {
+  color: #b18d44;
+}
+
+.article-content strong {
+  color: var(--navy);
+}
+
+/* INFO BOX */
+
+.info-box {
+  background: #f0f6fc;
+  border-left: 4px solid var(--blue);
+  padding: 25px 28px;
+  border-radius: 5px 12px 12px 5px;
+  margin: 30px 0;
+}
+
+.info-box p {
+  margin: 0;
+}
+
+.info-box strong {
+  color: var(--blue);
+}
+
+/* TABLE */
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 25px 0 35px;
+}
+
+.info-table td {
+  padding: 16px 15px;
+  border-bottom: 1px solid #e4ebf2;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #65788a;
+}
+
+.info-table td:first-child {
+  width: 38%;
+  font-weight: 700;
+  color: var(--navy);
+  background: #f6f9fc;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  position: sticky;
+  top: 110px;
+}
+
+.sidebar-box {
+  padding: 27px;
+  background: #f3f8fd;
+  border: 1px solid #e0eaf3;
+  border-radius: 14px;
+  margin-bottom: 25px;
+}
+
+.sidebar-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 500;
+  color: var(--navy);
+  margin-bottom: 20px;
+}
+
+.sidebar-box ul {
+  list-style: none;
+}
+
+.sidebar-box li {
+  padding: 12px 0;
+  border-bottom: 1px solid #dce6ef;
+  font-size: 13px;
+  color: #64798b;
+  line-height: 1.5;
+}
+
+.sidebar-box li:last-child {
+  border: none;
+}
+
+.sidebar-box li a:hover {
+  color: var(--blue);
+}
+
+.sidebar-cta {
+  background: var(--blue);
+  padding: 30px 25px;
+  border-radius: 14px;
+  color: white;
+}
+
+.sidebar-cta h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.sidebar-cta p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #dceafa;
+  margin-bottom: 22px;
+}
+
+.sidebar-cta a {
+  display: inline-block;
+  background: white;
+  color: var(--blue);
+  padding: 12px 19px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ARTICLE END */
+
+.article-end {
+  margin-top: 55px;
+  padding: 30px;
+  background: #f1f7fc;
+  border-radius: 14px;
+}
+
+.article-end h3 {
+  margin-top: 0;
+}
+
+.article-end p {
+  margin-bottom: 0;
+}
+
+/* CTA */
+
+.experience {
+  text-align: center;
+  padding: 100px 20px;
+  background: #f0f6fc;
+}
+
+.experience h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 5vw, 66px);
+  line-height: 1.15;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.experience h2 em {
+  color: var(--blue);
+}
+
+.experience p {
+  color: var(--muted);
+  max-width: 600px;
+  line-height: 1.8;
+  margin: 22px auto 30px;
+}
+
+.blue-button {
+  display: inline-block;
+  background: var(--blue);
+  border: 2px solid white;
+  border-radius: 40px;
+  padding: 15px 28px;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* FOOTER - SAME SOVANA DESIGN */
+
+.footer {
+  background: #08499a;
+  color: #dce9f8;
+  padding: 85px 7% 25px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.45fr .8fr .95fr 1.1fr;
+  gap: 55px;
+  max-width: 1500px;
+  margin: auto;
+}
+
+.footer-about h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 58px;
+  font-weight: 500;
+  color: white;
+}
+
+.footer-about > span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #e0c77d;
+  font-weight: 700;
+}
+
+.gold-divider {
+  width: 195px;
+  height: 1px;
+  background: var(--gold);
+  margin: 30px 0;
+}
+
+.footer-about p {
+  max-width: 410px;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.discover {
+  display: inline-block;
+  margin-top: 25px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: white;
+}
+
+.footer h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.gold-line {
+  width: 48px;
+  height: 2px;
+  background: var(--gold);
+  margin-bottom: 27px;
+}
+
+.footer-links a {
+  display: block;
+  margin-bottom: 19px;
+  color: #d4e2f2;
+  font-size: 15px;
+  transition: .3s;
+}
+
+.footer-links a:hover {
+  color: var(--gold);
+}
+
+.visit-item {
+  border-bottom: 1px solid #ffffff26;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+}
+
+.visit-item strong {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #e2c66e;
+}
+
+.visit-item p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+
+.copyright {
+  text-align: center;
+  margin: 55px auto 0;
+  padding-top: 25px;
+  border-top: 1px solid #ffffff20;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.copyright p {
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+.copyright strong {
+  color: #e1c36c;
+  letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1250px) {
+
+  .logo {
+    width: 220px;
+  }
+
+  .navigation {
+    gap: 4px;
+  }
+
+  .navigation a {
+    font-size: 12px;
+    padding: 11px 8px;
+  }
+
+  .footer-grid {
+    gap: 30px;
+  }
+
+}
+
+@media(max-width: 900px) {
+
+  .header {
+    width: 96%;
+    padding: 7px 15px;
+  }
+
+  .logo {
+    width: 205px;
+    height: 52px;
+  }
+
+  .menu-icon {
+    display: block;
+    margin-left: auto;
+  }
+
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #d7e3ef;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 15px 30px #123b5a20;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #menu-toggle:checked ~ .navigation {
+    display: flex;
+  }
+
+  .article-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .sidebar {
+    position: static;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media(max-width: 560px) {
+
+  .header {
+    top: 8px;
+    margin-top: 8px;
+  }
+
+  .logo {
+    width: 165px;
+    height: 47px;
+  }
+
+  .login {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+
+  .article-hero {
+    padding: 65px 6% 50px;
+  }
+
+  .article-hero h1 {
+    font-size: 43px;
+  }
+
+  .article-meta {
+    gap: 12px;
+  }
+
+  .article-container {
+    padding: 40px 20px 70px;
+  }
+
+  .cover-image {
+    height: 250px;
+  }
+
+  .article-content h2 {
+    font-size: 30px;
+    margin-top: 38px;
+  }
+
+  .article-content h3 {
+    font-size: 22px;
+  }
+
+  .article-content p,
+  .article-content li {
+    font-size: 14px;
+  }
+
+  .info-table td {
+    padding: 12px 9px;
+    font-size: 12px;
+  }
+
+  .footer {
+    padding: 60px 7% 25px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .footer-about h2 {
+    font-size: 48px;
+  }
+
+  .copyright p {
+    font-size: 15px;
+  }
+
+}
+
+</style>
+
 </head>
 
 <body>
 
-  <!-- HEADER -->
-  <header class="site-header">
-    <nav class="navbar">
+<!-- HEADER -->
 
-      <a href="https://sovana.in/" class="logo" aria-label="SOVANA Home">
-        <img src="https://sovana.in/assets/sovana-navbar-logo-DfvoWEO2.png" alt="SOVANA By Trees and Treats">
+<header class="header">
+
+  <a href="https://sovana.in/" class="logo">
+
+    <img
+      src="https://sovana.in/assets/sovana-navbar-logo-DfvoWEO2.png"
+      alt="SOVANA"
+    >
+
+  </a>
+
+  <input type="checkbox" id="menu-toggle">
+
+  <label for="menu-toggle" class="menu-icon">☰</label>
+
+  <nav class="navigation">
+
+    <a href="https://blog.sovana.in/">Home</a>
+
+    <a href="https://sovana.in/about">About</a>
+
+    <a href="https://sovana.in/gallery">Gallery</a>
+
+    <a href="https://sovana.in/events">Book an Event</a>
+
+    <a href="https://sovana.in/upcoming-sovana">
+      Upcoming @ SOVANA
+    </a>
+
+    <a href="https://sovana.in/login">
+      Reserve a Table
+    </a>
+
+    <a href="https://sovana.in/contact">Contact</a>
+
+    <a href="https://blog.sovana.in/" class="blog-active">
+      Blog
+    </a>
+
+  </nav>
+
+  <a href="https://sovana.in/login" class="login">
+    ♙ Login
+  </a>
+
+</header>
+
+
+<!-- ARTICLE HERO -->
+
+<section class="article-hero">
+
+  <div class="breadcrumb">
+
+    <a href="/">Home</a>
+    /
+    <a href="https://blog.sovana.in/">Blog</a>
+    /
+    Top Restaurant in Greater Noida
+
+  </div>
+
+  <span class="article-category">
+    SOVANA FOOD &amp; DINING · GREATER NOIDA
+  </span>
+
+  <h1>
+
+    <a href="https://sovana.in/">
+      Top Restaurant in <em>Greater Noida:</em>
+      SOVANA By Trees and Treats
+    </a>
+
+  </h1>
+
+  <p>
+    Explore the vegetarian menu and indoor and garden
+    seating at SOVANA, opposite JIMS College in
+    Knowledge Park III.
+  </p>
+
+  <div class="article-meta">
+
+    <span>✦ SOVANA Blogs</span>
+
+    <span>◷ 5–6 MIN READ</span>
+
+    <span>⌖ GREATER NOIDA, INDIA</span>
+
+  </div>
+
+</section>
+
+
+<!-- ARTICLE CONTENT -->
+
+<main class="article-container">
+
+<article class="article-content">
+
+  <!-- COVER IMAGE -->
+
+  <div class="cover-image">
+
+    <img
+      src="./images/top-restaurant-in-greater-noida.webp"
+      alt="Top Restaurant in Greater Noida - SOVANA By Trees and Treats"
+    >
+
+  </div>
+
+
+  <!-- INTRODUCTION -->
+
+  <p class="article-intro">
+
+    Greater Noida has a growing dining scene, so there
+    are more places to choose from than before. Still,
+    finding a restaurant that suits the whole group
+    takes more than checking the menu.
+
+    Some people want bold, familiar flavours, others
+    prefer lighter dishes, and most families also want
+    a comfortable place to sit and talk.
+
+    The
+
+    <a class="keyword-link" href="https://sovana.in/">
+      top restaurant in Greater Noida
+    </a>
+
+    is one that gets all of these right.
+
+  </p>
+
+  <p>
+
+    Choosing a restaurant for a family outing involves
+    more than the food itself. A quick lunch after
+    shopping, a relaxed weekend dinner or a birthday
+    celebration may each call for a different kind
+    of setting.
+
+    Families often look for a place where the experience
+    feels easy rather than rushed, where the seating
+    is comfortable and where different food preferences
+    can be accommodated.
+
+    SOVANA By Trees and Treats is built around exactly
+    this kind of experience.
+
+  </p>
+
+
+  <!-- CHOOSING A RESTAURANT -->
+
+  <h2 id="choosing">
+    What Makes a Restaurant Worth Visiting?
+  </h2>
+
+  <p>
+
+    A good restaurant should offer more than a long
+    list of dishes. The menu should be clear and varied
+    enough for diners with different tastes, and the
+    atmosphere should be pleasant enough to make the
+    meal feel like an occasion.
+
+    Comfortable seating matters too, especially for
+    families with children or older members who want
+    to relax over a meal.
+
+    A cosy, thoughtfully designed space often makes
+    a bigger difference than formal decor.
+
+  </p>
+
+  <p>
+
+    Dietary preference is another important consideration.
+    Many families prefer to dine at a completely vegetarian
+    restaurant, and for them the menu needs to be
+    vegetarian throughout.
+
+    When the food, the setting and the seating all work
+    together, a restaurant becomes suitable for everyday
+    lunches as well as special evenings.
+
+  </p>
+
+
+  <!-- PURE VEGETARIAN RESTAURANT -->
+
+  <h2 id="vegetarian">
+    SOVANA By Trees and Treats: A Pure Vegetarian
+    Restaurant in Greater Noida
+  </h2>
+
+  <p>
+
+    SOVANA By Trees and Treats is a purely
+
+    <a href="https://share.google/alF02GLVA5hHd7vgO">vegetarian restaurant in Greater Noida</a>.
+
+    It is located opposite JIMS College in Knowledge
+    Park III and combines a fine dining concept with
+    a cosy cafe atmosphere.
+
+    This gives it a setting that suits a casual meal
+    as well as a carefully planned dinner. Its location
+    is also convenient for people who live, study or
+    work around Knowledge Park.
+
+  </p>
+
+  <p>
+
+    The restaurant has a lush, garden-themed ambience
+    that sets it apart from a conventional dining space.
+
+    The greenery-inspired concept creates a visually
+    pleasant environment, and for a family outing the
+    surroundings become part of the experience.
+
+    People come together to eat, but they also have
+    time to talk and enjoy one another's company.
+
+  </p>
+
+
+  <!-- SEATING -->
+
+  <h2 id="seating">
+    Indoor and Outdoor Seating
+  </h2>
+
+  <p>
+
+    SOVANA offers both indoor and outdoor seating,
+    so visitors can choose according to their preference.
+
+    Indoor seating suits diners who prefer a traditional
+    restaurant setting, while the outdoor area offers
+    an open, garden-inspired atmosphere.
+
+    Visitors with a particular seating preference can
+    confirm the arrangements with the restaurant
+    before visiting.
+
+  </p>
+
+
+  <!-- MULTI CUISINE MENU -->
+
+  <h2 id="menu">
+    A Multi-Cuisine Menu Built for Shared Tables
+  </h2>
+
+  <p>
+
+    SOVANA's menu covers Chinese cuisine alongside
+    North Indian, Continental and Mediterranean options.
+
+    For a group where some people want Chinese food
+    and others prefer something different, this range
+    makes it easier to agree on one destination.
+
+    Nobody has to compromise entirely on their preference.
+
+  </p>
+
+  <p>
+
+    One of the practical advantages of a multi-cuisine
+    restaurant is the flexibility it offers when people
+    dine together.
+
+    Family members do not always share the same tastes.
+    Some may want the familiar comfort of North Indian
+    food, while others may be in the mood for Chinese
+    dishes.
+
+    Continental and Mediterranean options add further
+    variety, so the group can explore different culinary
+    traditions at one table.
+
+  </p>
+
+  <p>
+
+    Chinese cuisine is known for its balance of textures
+    and flavours, and it is a good choice for people
+    who want to try something different from their
+    usual meals.
+
+    Having it available alongside other cuisines means
+    the decision is about convenience and shared
+    enjoyment rather than a single fixed choice.
+
+  </p>
+
+
+  <!-- GARDEN AMBIENCE -->
+
+  <h2 id="garden">
+    A Garden-Themed Setting for Dining
+  </h2>
+
+  <p>
+
+    The atmosphere of a restaurant often shapes how
+    people remember an outing. A meal may be the main
+    reason for visiting, but the setting influences
+    how the time feels.
+
+    A comfortable space gives family members room to
+    talk and catch up, which is especially welcome
+    on weekend lunches and dinners.
+
+  </p>
+
+  <p>
+
+    SOVANA's garden-themed concept, combined with indoor
+    and outdoor seating, gives visitors options for
+    different moods.
+
+    The cosy cafe atmosphere suits informal plans,
+    such as meeting friends or taking a break during
+    a busy day, while the fine dining positioning adds
+    a more deliberate feel for planned meals.
+
+  </p>
+
+
+  <!-- FAMILY DINING AND CELEBRATIONS -->
+
+  <h2 id="celebrations">
+    Family Dinners, Birthdays and Small Celebrations
+  </h2>
+
+  <p>
+
+    Restaurants are often chosen for occasions that
+    bring people together. Birthdays, anniversaries
+    and family get-togethers are good reasons to step
+    away from routine and share a meal.
+
+    A restaurant makes planning easier because the
+    whole group can meet at one place.
+
+  </p>
+
+  <p>
+
+    SOVANA is also positioned as an
+
+    <a href="https://sovana.in/events">events venue</a>
+
+    in Greater Noida and Knowledge Park.
+
+    Its garden-themed ambience, indoor and outdoor
+    seating and multi-cuisine vegetarian menu make it
+    worth considering for gatherings and celebrations.
+
+    A varied menu helps when guests have different
+    food preferences, and the setting gives organisers
+    another reason to choose it.
+
+  </p>
+
+
+  <!-- LOCATION AND GOOGLE MAPS -->
+
+  <h2 id="location">
+    Location and Planning Your Visit
+  </h2>
+
+  <p>
+
+    <a href="https://maps.app.goo.gl/BcuT3ft1Gq35C2uy6">
+      SOVANA By Trees and Treats
+    </a>
+
+    is located opposite JIMS College in Knowledge Park III,
+    Greater Noida.
+
+    This makes it easy to find for people already in
+    or around Knowledge Park, including residents,
+    students and working professionals.
+
+    If you are travelling from another part of Greater
+    Noida, check the route on
+
+    <a class="content-link" href="https://maps.app.goo.gl/BcuT3ft1Gq35C2uy6">
+      Google Maps
+    </a>
+
+    before leaving to estimate your travel time.
+
+  </p>
+
+
+  <!-- WHY VISIT SOVANA -->
+
+  <h2 id="why-sovana">
+    Why Visit SOVANA
+  </h2>
+
+  <p>
+
+    The
+
+    <a class="keyword-link" href="https://sovana.in/">
+      top restaurant in Greater Noida
+    </a>
+
+    is the one that fits the people joining you,
+    the food they enjoy and the kind of atmosphere
+    you want.
+
+    A varied menu helps when everyone has different
+    preferences, comfortable seating makes it easier
+    to spend time together, and a convenient location
+    keeps the outing simple.
+
+  </p>
+
+  <p>
+
+    SOVANA By Trees and Treats is worth considering
+    if you want a purely vegetarian restaurant in
+    Greater Noida with a garden-themed setting and
+    a multi-cuisine menu.
+
+    Located opposite JIMS College in Knowledge Park III,
+    it offers Chinese, North Indian, Continental and
+    Mediterranean cuisines, along with indoor and
+    outdoor seating.
+
+    Its cosy cafe atmosphere and fine dining concept
+    suit both casual visits and planned gatherings.
+
+  </p>
+
+
+  <!-- INFORMATION BOX -->
+
+  <div class="info-box">
+
+    <p>
+
+      Before you go, check the restaurant's
+
+      <a class="content-link" href="https://sovana.in/">website</a>,
+
+      look up its
+
+      <a class="content-link" href="https://share.google/alF02GLVA5hHd7vgO">
+        Google Business listing
       </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-        ☰
-      </button>
+      and contact the team directly for current details.
 
-      <ul class="nav-links" id="navLinks">
-        <li><a href="/">Home</a></li>
-        <li><a href="https://sovana.in/about">About</a></li>
-        <li><a href="https://sovana.in/gallery">Gallery</a></li>
-        <li><a href="https://sovana.in/events">Book an Events</a></li>
-        <li><a href="https://sovana.in/upcoming-sovana">Upcoming @ SOVANA</a></li>
-        <li><a href="https://sovana.in/contact">Contact</a></li>
-        <li><a href="https://sovana.in/login" class="nav-cta">Reserve a Table</a></li>
-      </ul>
+    </p>
 
-    </nav>
-  </header>
+  </div>
 
-  <!-- HERO -->
-  <section class="article-hero">
-    <div class="hero-inner">
-      <span class="article-category">SOVANA FOOD & DINING</span>
 
-      <h1>Top Restaurant in Greater Noida: SOVANA By Trees and Treats</h1>
+  <!-- ARTICLE END -->
 
+  <div class="article-end">
+
+    <h3>Plan Your Visit to SOVANA</h3>
+
+    <p>
+      Enjoy vegetarian multi-cuisine dining in a
+      garden-inspired setting at SOVANA By Trees and
+      Treats, Knowledge Park III, Greater Noida.
+    </p>
+
+    <a
+      href="https://sovana.in/login"
+      style="display:inline-block;margin-top:16px"
+    >
+      RESERVE A TABLE
+    </a>
+
+  </div>
+
+</article>
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+  <div class="sidebar-box">
+
+    <h3>In This Article</h3>
+
+    <ul>
+
+      <li>
+        <a href="#choosing">
+          Choosing a Restaurant
+        </a>
+      </li>
+
+      <li>
+        <a href="#vegetarian">
+          Vegetarian Dining at SOVANA
+        </a>
+      </li>
+
+      <li>
+        <a href="#seating">
+          Indoor and Outdoor Seating
+        </a>
+      </li>
+
+      <li>
+        <a href="#menu">
+          Multi-Cuisine Menu
+        </a>
+      </li>
+
+      <li>
+        <a href="#garden">
+          Garden Ambience
+        </a>
+      </li>
+
+      <li>
+        <a href="#celebrations">
+          Family Celebrations
+        </a>
+      </li>
+
+      <li>
+        <a href="#location">
+          Location and Directions
+        </a>
+      </li>
+
+      <li>
+        <a href="#why-sovana">
+          Why Visit SOVANA
+        </a>
+      </li>
+
+    </ul>
+
+  </div>
+
+
+  <div class="sidebar-box">
+
+    <h3>Explore SOVANA</h3>
+
+    <ul>
+
+      <li>
+        <a href="https://sovana.in/">
+          Official Website
+        </a>
+      </li>
+
+      <li>
+        <a href="https://sovana.in/gallery">
+          Restaurant Gallery
+        </a>
+      </li>
+
+      <li>
+        <a href="https://sovana.in/login">
+          Table Reservation
+        </a>
+      </li>
+
+      <li>
+        <a href="https://sovana.in/contact">
+          Contact SOVANA
+        </a>
+      </li>
+
+      <li>
+        <a href="https://maps.app.goo.gl/BcuT3ft1Gq35C2uy6">
+          Google Maps
+        </a>
+      </li>
+
+      <li>
+        <a href="https://share.google/alF02GLVA5hHd7vgO">
+          Google Business Profile
+        </a>
+      </li>
+
+    </ul>
+
+  </div>
+
+
+  <div class="sidebar-cta">
+
+    <h3>Experience SOVANA</h3>
+
+    <p>
+      Discover Greek-inspired flavours, Mediterranean
+      dining and a beautiful garden-inspired atmosphere.
+    </p>
+
+    <a href="https://sovana.in/login">
+      BOOK A TABLE →
+    </a>
+
+  </div>
+
+</aside>
+
+</main>
+
+
+<!-- EXPERIENCE CTA -->
+
+<section class="experience">
+
+  <span class="article-category">
+    THE SOVANA EXPERIENCE
+  </span>
+
+  <h2>
+
+    Where Dining Meets<br>
+    <em>Beautiful Moments.</em>
+
+  </h2>
+
+  <p>
+    Experience Greek-inspired flavours, Mediterranean
+    cuisine and elegant hospitality at SOVANA, Greater Noida.
+  </p>
+
+  <a href="https://sovana.in/login" class="blue-button">
+    RESERVE A TABLE →
+  </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+  <div class="footer-grid">
+
+    <div class="footer-about">
+
+      <h2>SOVANA</h2>
+
+      <span>
+        GREEK · MEDITERRANEAN · HOSPITALITY
+      </span>
+
+      <div class="gold-divider"></div>
+
+      <p>
+        Experience Greek-inspired flavours, Mediterranean
+        cuisine and elegant hospitality at SOVANA, a luxury
+        dining destination in Greater Noida.
+      </p>
+
+      <a href="https://sovana.in/about" class="discover">
+        DISCOVER SOVANA ⟶
+      </a>
+
+    </div>
+
+
+    <div class="footer-links">
+
+      <h3>Explore</h3>
 
       <div class="gold-line"></div>
+
+      <a href="https://sovana.in/">Home</a>
+
+      <a href="https://sovana.in/about">
+        About SOVANA
+      </a>
+
+      <a href="https://sovana.in/gallery">
+        Gallery
+      </a>
+
+      <a href="https://sovana.in/contact">
+        Contact Us
+      </a>
+
     </div>
-  </section>
 
-  <!-- ARTICLE CONTENT -->
-  <main class="article-wrapper">
-    <article class="article-content">
 
-      <p>
-        Greater Noida has a growing dining scene, so there are more places to choose from than before. Still, finding a restaurant that suits the whole group takes more than checking the menu. Some people want bold, familiar flavours, others prefer lighter dishes, and most families also want a comfortable place to sit and talk. The <a class="keyword-link" href="https://sovana.in/">top restaurant in Greater Noida</a> is one that gets all of these right.
-      </p>
+    <div class="footer-links">
 
-      <p>
-        Choosing a restaurant for a family outing involves more than the food itself. A quick lunch after shopping, a relaxed weekend dinner or a birthday celebration may each call for a different kind of setting. Families often look for a place where the experience feels easy rather than rushed, where the seating is comfortable and where different food preferences can be accommodated. SOVANA By Trees and Treats is built around exactly this kind of experience.
-      </p>
+      <h3>Blog</h3>
 
-      <h2>What Makes a Restaurant Worth Visiting?</h2>
+      <div class="gold-line"></div>
 
-      <p>
-        A good restaurant should offer more than a long list of dishes. The menu should be clear and varied enough for diners with different tastes, and the atmosphere should be pleasant enough to make the meal feel like an occasion. Comfortable seating matters too, especially for families with children or older members who want to relax over a meal. A cosy, thoughtfully designed space often makes a bigger difference than formal decor.
-      </p>
+      <a href="https://blog.sovana.in/">
+        SOVANA Journal
+      </a>
 
-      <p>
-        Dietary preference is another important consideration. Many families prefer to dine at a completely vegetarian restaurant, and for them the menu needs to be vegetarian throughout. When the food, the setting and the seating all work together, a restaurant becomes suitable for everyday lunches as well as special evenings.
-      </p>
+      <a href="https://blog.sovana.in/">
+        Food &amp; Dining
+      </a>
 
-      <h2>SOVANA By Trees and Treats: A Pure Vegetarian Restaurant in Greater Noida</h2>
+      <a href="https://blog.sovana.in/">
+        Restaurant Guides
+      </a>
 
-      <p>
-        SOVANA By Trees and Treats is a purely vegetarian restaurant in Greater Noida. It is located opposite JIMS College in Knowledge Park III and combines a fine dining concept with a cosy cafe atmosphere. This gives it a setting that suits a casual meal as well as a carefully planned dinner. Its location is also convenient for people who live, study or work around Knowledge Park.
-      </p>
+      <a href="https://blog.sovana.in/">
+        Lifestyle Stories
+      </a>
 
-      <p>
-        The restaurant has a lush, garden-themed ambience that sets it apart from a conventional dining space. The greenery-inspired concept creates a visually pleasant environment, and for a family outing the surroundings become part of the experience. People come together to eat, but they also have time to talk and enjoy one another's company.
-      </p>
+    </div>
 
-      <h2>Indoor and Outdoor Seating</h2>
 
-      <p>
-        SOVANA offers both indoor and outdoor seating, so visitors can choose according to their preference. Indoor seating suits diners who prefer a traditional restaurant setting, while the outdoor area offers an open, garden-inspired atmosphere. Visitors with a particular seating preference can confirm the arrangements with the restaurant before visiting.
-      </p>
+    <div class="footer-visit">
 
-      <h2>A Multi-Cuisine Menu Built for Shared Tables</h2>
+      <h3>Visit SOVANA</h3>
 
-      <p>
-        SOVANA's menu covers Chinese cuisine alongside North Indian, Continental and Mediterranean options. For a group where some people want Chinese food and others prefer something different, this range makes it easier to agree on one destination. Nobody has to compromise entirely on their preference.
-      </p>
+      <div class="gold-line"></div>
 
-      <p>
-        One of the practical advantages of a multi-cuisine restaurant is the flexibility it offers when people dine together. Family members do not always share the same tastes. Some may want the familiar comfort of North Indian food, while others may be in the mood for Chinese dishes. Continental and Mediterranean options add further variety, so the group can explore different culinary traditions at one table.
-      </p>
+      <div class="visit-item">
 
-      <p>
-        Chinese cuisine is known for its balance of textures and flavours, and it is a good choice for people who want to try something different from their usual meals. Having it available alongside other cuisines means the decision is about convenience and shared enjoyment rather than a single fixed choice.
-      </p>
-
-      <h2>A Garden-Themed Setting for Dining</h2>
-
-      <p>
-        The atmosphere of a restaurant often shapes how people remember an outing. A meal may be the main reason for visiting, but the setting influences how the time feels. A comfortable space gives family members room to talk and catch up, which is especially welcome on weekend lunches and dinners.
-      </p>
-
-      <p>
-        SOVANA's garden-themed concept, combined with indoor and outdoor seating, gives visitors options for different moods. The cosy cafe atmosphere suits informal plans, such as meeting friends or taking a break during a busy day, while the fine dining positioning adds a more deliberate feel for planned meals.
-      </p>
-
-      <h2>Family Dinners, Birthdays and Small Celebrations</h2>
-
-      <p>
-        Restaurants are often chosen for occasions that bring people together. Birthdays, anniversaries and family get-togethers are good reasons to step away from routine and share a meal. A restaurant makes planning easier because the whole group can meet at one place.
-      </p>
-
-      <p>
-        SOVANA is also positioned as an events venue in Greater Noida and Knowledge Park. Its garden-themed ambience, indoor and outdoor seating and multi-cuisine vegetarian menu make it worth considering for gatherings and celebrations. A varied menu helps when guests have different food preferences, and the setting gives organisers another reason to choose it.
-      </p>
-
-      <h2>Location and Planning Your Visit</h2>
-
-      <p>
-        SOVANA By Trees and Treats is located opposite JIMS College in Knowledge Park III, Greater Noida. This makes it easy to find for people already in or around Knowledge Park, including residents, students and working professionals. If you are travelling from another part of Greater Noida, check the route on <a class="content-link" href="https://maps.app.goo.gl/BcuT3ft1Gq35C2uy6"   >Google Maps</a> before leaving to estimate your travel time.
-      </p>
-
-      <h2>Why Visit SOVANA</h2>
-
-      <p>
-        The <a class="keyword-link" href="https://sovana.in/">top restaurant in Greater Noida</a> is the one that fits the people joining you, the food they enjoy and the kind of atmosphere you want. A varied menu helps when everyone has different preferences, comfortable seating makes it easier to spend time together, and a convenient location keeps the outing simple. SOVANA By Trees and Treats is worth considering if you want a purely vegetarian restaurant in Greater Noida with a garden-themed setting and a multi-cuisine menu. Located opposite JIMS College in Knowledge Park III, it offers Chinese, North Indian, Continental and Mediterranean cuisines, along with indoor and outdoor seating. Its cosy cafe atmosphere and fine dining concept suit both casual visits and planned gatherings. Before you go, check the restaurant's <a class="content-link" href="https://sovana.in/"   >website</a>, look up its <a class="content-link" href="https://share.google/alF02GLVA5hHd7vgO"   >Google Business listing</a> and contact the team directly for current details.
-      </p>
-
-      <!-- CTA -->
-      <div class="article-cta">
-        <h3>Plan Your Visit to SOVANA</h3>
-        <p>
-          Enjoy vegetarian multi-cuisine dining in a garden-inspired setting at SOVANA By Trees and Treats, Knowledge Park III, Greater Noida.
-        </p>
-        <a href="https://sovana.in/login" class="cta-button">RESERVE A TABLE</a>
-      </div>
-
-    </article>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="footer-container">
-
-      <div class="footer-brand">
-        <a href="https://sovana.in/">
-          <img src="https://sovana.in/assets/sovana-navbar-logo-DfvoWEO2.png" alt="SOVANA By Trees and Treats Logo">
-        </a>
-
-        <div class="footer-tagline">GREEK · MEDITERRANEAN · HOSPITALITY</div>
+        <strong>LOCATION</strong>
 
         <p>
-          Experience Greek-inspired flavours, Mediterranean cuisine and elegant hospitality at SOVANA By Trees and Treats. Discover a welcoming dining space designed for memorable meals and special moments.
-        </p>
-      </div>
 
-      <div class="footer-column">
-        <h3>Explore</h3>
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="https://sovana.in/about">About SOVANA</a></li>
-          <li><a href="https://sovana.in/gallery">Gallery</a></li>
-          <li><a href="https://sovana.in/contact">Contact Us</a></li>
-        </ul>
-      </div>
+          <a href="https://maps.app.goo.gl/BcuT3ft1Gq35C2uy6">
 
-      <div class="footer-column">
-        <h3>Dine at SOVANA</h3>
-        <ul>
-          <li><a href="https://sovana.in/login">Reserve a Table</a></li>
-          <li><a href="https://sovana.in/events">Book an Event</a></li>
-          <li><a href="https://sovana.in/upcoming-sovana">Upcoming @ SOVANA</a></li>
-        </ul>
-      </div>
+            Opposite JIMS College, Knowledge Park III,
+            Greater Noida, Uttar Pradesh 201308
 
-      <div class="footer-column">
-        <h3>Visit Us</h3>
-        <p>
-          Opposite JIMS College, Knowledge Park III, Greater Noida, Uttar Pradesh 201308
+          </a>
+
         </p>
 
-        <p>
-          <strong>Reservations</strong><br>
-          Contact SOVANA for table reservations
-        </p>
+      </div>
+
+
+      <div class="visit-item">
+
+        <strong>RESERVATIONS</strong>
 
         <p>
-          <strong>Opening Hours</strong><br>
+
+          <a href="https://sovana.in/contact">
+            Contact SOVANA for table reservations
+          </a>
+
+        </p>
+
+      </div>
+
+
+      <div class="visit-item">
+
+        <strong>HOURS</strong>
+
+        <p>
           11:00 AM – 11:00 PM<br>
           Monday – Sunday
         </p>
 
-        <p>
-          <a href="https://maps.app.goo.gl/BcuT3ft1Gq35C2uy6"   >Get Directions on Google Maps</a>
-        </p>
       </div>
 
     </div>
 
-    <div class="footer-bottom">
-      <p>© 2026 TREES &amp; TREATS HOSPITALITY SERVICES. All rights reserved.</p>
+  </div>
 
-      <p>
-        Designed and Developed by
-        <a href="https://snapticlemedia.in/"   >SNAPTICLEMEDIA</a>
-      </p>
-    </div>
-  </footer>
 
-  <!-- MOBILE MENU SCRIPT -->
-  <script>
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
+  <div class="copyright">
 
-    menuToggle.addEventListener("click", function () {
-      navLinks.classList.toggle("active");
+    © 2026 TREES &amp; TREATS HOSPITALITY SERVICES.
+    All rights reserved.
 
-      const isExpanded = navLinks.classList.contains("active");
-      menuToggle.setAttribute("aria-expanded", isExpanded);
-      menuToggle.innerHTML = isExpanded ? "&times;" : "☰";
-    });
+    <p>
 
-    document.querySelectorAll(".nav-links a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        navLinks.classList.remove("active");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.innerHTML = "☰";
-      });
-    });
-  </script>
+      Designed and Developed by
+
+      <a href="https://snapticlemedia.in/">
+        <strong>SNAPTICLEMEDIA</strong>
+      </a>
+
+    </p>
+
+  </div>
+
+</footer>
 
 </body>
 </html>
